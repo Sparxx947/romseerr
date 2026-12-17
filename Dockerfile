@@ -5,7 +5,7 @@
 # `docker` in dependabot.yml), es veraltet also nicht still.
 # EN: pinned by digest, not by tag — otherwise two builds of the same commit are two
 # different programs, which requirements.txt already prevents for the packages.
-FROM python:3.14-slim@sha256:cad9a2c871761c413caa6fdd6441c783451e740a48aaeba60ae62a8b53525ef6
+FROM python:3.15-slim@sha256:b70a7fb3e60ceaf202ec9643be7d05cfddd334840ec58c54cda64242d743e41d
 # p7zip-full fuer den Umbau aus der Oberflaeche (#593): `unar` allein reicht nicht — der
 # Wegwerf-Container hat `p7zip` bisher bei jedem Start nachinstalliert, und ohne 7z bliebe
 # ein Teil der Archive im vollen Umbau liegen, ohne dass es jemandem auffiele.
